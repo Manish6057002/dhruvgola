@@ -10,7 +10,7 @@
   "dependencies": {
     "@types/nodemailer": "^7.0.3",
     "bootstrap": "^5.3.8",
-    "next": "15.5.4",
+    "next": "15.5.9",
     "nodemailer": "^7.0.10",
     "react": "19.1.0",
     "react-animate-height": "^3.2.3",
